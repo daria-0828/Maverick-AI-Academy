@@ -1,0 +1,56 @@
+/* things like buttons (which should be consistant across all pages), execpe their colors,
+would be written here using class ids*/
+
+
+/* ------------- BUTTON ------------- */
+.button {
+    /* defaults to gold button */
+    --btn-bg: var(--gold);
+    --btn-highlight: var(--light-yellow);
+    --btn-shadow: var(--dark-yellow);
+    --border-width: 6px;
+
+    position: relative;
+    display: inline-block;
+    padding: 20px 80px;
+    font-family: sans-serif;
+    font-size: 24px;
+    color: black;
+    background-color: var(--btn-bg);
+    border: none;
+    cursor: pointer;
+
+        box-shadow:
+        inset 6px 6px 0 var(--btn-highlight),
+        inset -6px -6px 0 var(--btn-shadow),
+        0 calc(-1 * var(--border-width)) 0 var(--black),
+        0 var(--border-width) 0 var(--black),
+        calc(-1 * var(--border-width)) 0 0 var(--black),
+        var(--border-width) 0 0 var(--black);
+
+    margin: var(--border-width);
+}
+
+/* Color varients of the button */
+.button--blue {
+    --btn-bg: var(--blue);
+    --btn-highlight: #d6eaf3;
+    --btn-shadow: #81aec1;
+}
+
+.button:hover {
+    transform: translate(-2px, -2px);
+}
+
+.button:active {
+    transform: translate(2px, 2px);
+
+
+    box-shadow:
+        inset 6px 6px 0 var(--btn-shadow),
+        inset -6px -6px 0 var(--btn-highlight),
+        0 calc(-1 * var(--border-width)) 0 var(--black),
+        0 var(--border-width) 0 var(--black),
+        calc(-1 * var(--border-width)) 0 0 var(--black),
+        var(--border-width) 0 0 var(--black);
+}

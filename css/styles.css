@@ -1,0 +1,52 @@
+
+
+:root {
+    /* Colors */
+    --black: #000000;
+    --navy: #1D285C;
+    --blue: #B8D2DD;
+    --gold: #F2C66D;
+    --light-yellow: #F9D58C;
+    --dark-yellow: #D6A94E;
+    --off-white: #DAE2E7;
+    --red: #C02B42;
+    --green: #41B941;
+}
+
+body {
+    background-color: var(--off-white);
+    margin: 0;
+}
+
+h1 {
+    font-size: 56px;
+}
+
+p {
+    font-size: 20px;
+}
+
+/* HERO SECTION */
+.hero {
+    background-color: var(--navy);
+    color: var(--off-white);
+
+    /* the 2 column layout look */
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* they each get half */
+    padding: 25px;
+}
+
+.hero_left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.hero__image {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    justify-self: center;
+}
