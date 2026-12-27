@@ -20,17 +20,35 @@ body {
 
 h1 {
     font-size: 56px;
+    color: var(--navy)
+}
+
+h2 {
+    font-size: 40px;
+    color: var(--navy);
+}
+
+h3 {
+    font-size: 28px;
+    color: var(--navy)
 }
 
 p {
     font-size: 20px;
 }
 
-/* HERO SECTION */
-.hero {
+/* COLOR BACKGROUNDS */
+.navy_bg {
     background-color: var(--navy);
     color: var(--off-white);
+}
 
+.navy_bg h1 {
+    color: var(--off-white)
+}
+
+/* HERO SECTION */
+#hero {
     /* the 2 column layout look */
     display: grid;
     grid-template-columns: 1fr 1fr; /* they each get half */
@@ -49,4 +67,60 @@ p {
     max-width: 550px;
     height: auto;
     justify-self: center;
+}
+
+/* PREVIEW SECTION */
+.preview {
+    background-color: var(--off-white);
+    text-align: center;
+}
+
+.preview_row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap:100px
+}
+
+#stats_panel {
+    display: flex;
+    flex-direction: column; /* Stacks the h3 title above the dl columns */
+    gap: 12px;              /* Controls space between the title and the stats */
+    background-color: var(--blue);
+    padding: 20px;
+    text-align: left;
+}
+
+#stats_panel h3 {
+    margin: 0; /* Removes default browser top/bottom heading margins */
+}
+
+dl.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px;
+    margin: 0; /* Removed top margin since #stats_panel gap now handles spacing */
+    text-align: center;
+}
+
+.stats > div {
+    flex: 1;
+    max-width: 100px;
+}
+
+.stats dt {
+    font-weight: bold;
+}
+
+.stats dd {
+    margin: 0;
+}
+
+
+
+
+/* HOW IT WORKS SECTION */
+.how_it_works {
+    background-color: var(--navy);
 }
