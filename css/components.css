@@ -4,9 +4,51 @@ would be written here using class ids*/
 
 
 /* ------------- HEADER ------------- */
+.header {
+    z-index: 10;
+    position: sticky;
+    top: 0; 
+    box-shadow: black;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    background-color: var(--navy);
+    color: var(--off-white);
+    padding: 16px 48px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.35);
+}
 
+.header_title {
+    color: var(--off-white);
+    font-size: 32px;
+}
 
+.header_logo {
+    background-color: white;
+}
 
+.header nav {
+  margin-left: auto;
+}
+
+.header nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header a {
+  display: block;
+  color: var(--off-white);
+  text-decoration: none;
+  padding: 8px;
+  font-weight: bold;
+}
+
+.header nav a:hover {
+  text-decoration: underline;
+} 
 
 
 /* ------------- BUTTON ------------- */
@@ -79,10 +121,17 @@ would be written here using class ids*/
     /* box shadow just to know: offset-x | offset-y | blur-radius | spread-radius | color */
     box-shadow: 8px 8px 0 0 var(--card-shadow);
     margin: 8px;
+    color: black;
+    padding: 20px;
 }
 
 /* yellow card */
 .card--yellow {
-    --card-bg: var(--yellow);
+    --card-bg: var(--gold);
     --card-shadow: var(--dark-yellow);
+}
+
+.card--white {
+    --card-bg: var(--off-white);
+    --card-shadow: #b3bdc4;
 }
