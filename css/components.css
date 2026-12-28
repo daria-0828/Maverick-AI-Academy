@@ -11,7 +11,6 @@ would be written here using class ids*/
     box-shadow: black;
     display: flex;
     align-items: center;
-    gap: 24px;
     background-color: var(--navy);
     color: var(--off-white);
     padding: 16px 48px;
@@ -36,6 +35,7 @@ would be written here using class ids*/
   list-style: none;
   margin: 0;
   padding: 0;
+  gap: 24px;
 }
 
 .header a {
@@ -62,7 +62,7 @@ would be written here using class ids*/
     position: relative;
     display: inline-block;
     padding: 16px 40px;
-    font-family: sans-serif;
+    font-family: var(--font-pixel);
     font-size: 16px;
     font-weight: bold;
     color: black;
@@ -92,6 +92,12 @@ would be written here using class ids*/
     --btn-bg: var(--green);
     --btn-highlight: #6cde6c;
     --btn-shadow: #29a129;
+}
+
+.button--red {
+    --btn-bg: var(--red);
+    --btn-highlight: #dc4e63;
+    --btn-shadow: #9e1c30;
 }
 
 .button:hover {

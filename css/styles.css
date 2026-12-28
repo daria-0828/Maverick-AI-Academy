@@ -9,11 +9,17 @@
     --off-white: #DAE2E7;
     --red: #C02B42;
     --green: #41B941;
+
+    /* Fonts */
+    --font-pixel: 'Press Start 2P', monospace;
+    --font-body: 'Space Grotesk', sans-serif;
 }
 
 body {
     background: var(--off-white);
     margin: 0;
+    font-family: var(--font-body);
+
 }
 
 .wrap {
@@ -23,20 +29,24 @@ body {
 }
 
 h1 {
-    font-size: 56px;
+    font-size: 40px;
     color: var(--navy);
     margin-bottom: 0px;
+    font-family: var(--font-pixel);
 }
 
 h2 {
-    font-size: 40px;
+    font-size: 32px;
     color: var(--navy);
     margin: 8px;
+    padding-bottom: 20px;
+    font-family: var(--font-pixel);
 }
 
 h3 {
     font-size: 28px;
     color: var(--navy);
+    font-family: var(--font-pixel);
 }
 
 p {
@@ -53,19 +63,21 @@ p {
 .navy_bg h1, .navy_bg h2 {
     color: var(--off-white);
     margin-bottom: 0px;
+    font-family: var(--font-pixel);
 }
 
 
 /* HERO SECTION */
 #hero {
     padding: 48px 25px;
+    flex-wrap: wrap;
 }
 
 #hero .wrap {
     display: grid;
     grid-template-columns: 1fr 1fr; /* they each get half */
-    gap: 48px;
-    max-width: 1200px;
+    gap: 32px;
+    max-width: 1000px;
     margin: 0 auto;
 }
 
@@ -77,10 +89,18 @@ p {
 }
 
 .hero_image {
-    width: 100%;
-    max-width: 550px;
+    width: 500px;
+    height: 250px;
     height: auto;
     justify-self: center;
+    border: 3px solid black;
+}
+
+.hero_buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
 }
 
 
@@ -157,7 +177,10 @@ dl.stats {
     background-color: #b3bdc4;
 }
 
-.num {font-size: 48px}
+.num {
+    font-size: 40px;
+    font-family: var(--font-pixel);
+}
 
 .info {
     flex: 1;
@@ -171,4 +194,19 @@ dl.stats {
     margin: 0;
     font-size: 16px;
     font-weight: normal;
+}
+
+
+/* ABOUT US PAGE */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+
+/* MAVERICK ACADEMY PAGE */
+.mod_img {
+    width: 96px;
+    height: 72px;
 }
