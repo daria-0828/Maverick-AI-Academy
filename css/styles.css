@@ -1,6 +1,5 @@
 :root {
     /* Colors */
-    --black: #000000;
     --navy: #1D285C;
     --blue: #B8D2DD;
     --gold: #F2C66D;
@@ -46,11 +45,13 @@ h2 {
 h3 {
     font-size: 28px;
     color: var(--navy);
-    font-family: var(--font-pixel);
+    font-family: var(--font-body);
+    font-weight: bold;
 }
 
 p {
     font-size: 20px;
+    font-family: var(--font-body);
 }
 
 
@@ -209,4 +210,26 @@ dl.stats {
 .mod_img {
     width: 96px;
     height: 72px;
+}
+
+
+/* MODULE PAGES */
+.mod_data {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.progress_container {
+    position: sticky;
+    bottom: 0;
+    background-color: var(--off-white);
+    padding: 32px;
+    padding-top: 48px;
+    background: linear-gradient(to top, var(--off-white) 50%, transparent);
+}
+
+.progress {
+    accent-color: var(--green);
+    width: 100%;
 }

@@ -129,6 +129,7 @@ would be written here using class ids*/
     margin: 8px;
     color: black;
     padding: 20px;
+    font-family: var(--font-body);
 }
 
 /* yellow card */
@@ -141,3 +142,5 @@ would be written here using class ids*/
     --card-bg: var(--off-white);
     --card-shadow: #b3bdc4;
 }
+
+.card h3 {font-family: var(--font-pixel);}
